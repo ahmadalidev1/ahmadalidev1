@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently working on **[Poni Charkha](https://www.ponicharkha.com/)**
+- 🔭Currently working on real-world projects
 - 👯 Looking to collaborate on **Open-source projects and modern web applications**
 - 🤝 Interested in **Scalable web applications and backend integration**
 - 🌱 Currently learning **MERN Stack, Advanced React, Node.js, Express.js & MongoDB**
