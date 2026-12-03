@@ -63,7 +63,7 @@
 
 ### 💼 Featured Project
 
-**[Poni Charkha](https://www.ponicharkha.com/)**
+working on real project worlds
 
 Working on a modern e-commerce platform, focusing on frontend development, product management, and user experience.
 
