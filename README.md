@@ -65,7 +65,7 @@
 
 working on real project worlds
 
-Working on a modern e-commerce platform, focusing on frontend development, product management, and user experience.
+Working on a modern e-commerce platform, focusing on frontend development, product management, and user experiences.
 
 ---
 
